@@ -33,3 +33,7 @@ A simple real-time chat web application, the project demonstrates how to create 
 5. Open in browser: `http://localhost/MyChatWebApp`.
 
 ## Screenshots
+![This is the Sign Up page.](/Screenshoots/1.png)
+![This is the Log In page.](/Screenshoots/2.png)
+![This is the Home page.](/Screenshoots/3.png)
+![This is the Chat page.](/Screenshoots/4.png)
